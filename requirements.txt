@@ -1,0 +1,7 @@
+numpy
+torch
+torch-geometric
+fastapi
+uvicorn
+pydantic
+httpx
